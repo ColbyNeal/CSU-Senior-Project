@@ -2233,3 +2233,15 @@
   margin: 24px 0 0 auto !important;
   align-self: flex-end;
 }
+
+/* Allow host event, leaderboard, and final results screens to scroll */
+@media (min-width: 901px) {
+  .host-game-screen:has(.leaderboard-lobby),
+  .host-game-screen:has(.event-lobby),
+  .host-game-screen:has(.final-results-lobby) {
+    height: auto;
+    min-height: 100dvh;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+}

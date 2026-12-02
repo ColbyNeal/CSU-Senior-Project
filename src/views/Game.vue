@@ -954,7 +954,7 @@ async function returnToHome() {
       </button>
 
       <p v-else class="game-description">
-        The second Start Game button will appear when everyone confirms.
+        The Start Game button will appear when everyone confirms.
       </p>
     </section>
 
